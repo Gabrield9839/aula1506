@@ -1,0 +1,23 @@
+body{
+    background-color: #8f0d0d
+    margin: 0;
+    padding: 40px;
+font family arial, sans-serif;
+}
+
+.cartao{
+    background-color: #ca7607;
+    max-width: 360px;
+    margin: 0 auto;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(250, 0, 0, 0.1);
+    text-align: center;
+    
+    button {
+        background-color: aqua;
+      color: white;
+      padding: 12px 24px;
+      border: none;
+      border-radius: 12px;
+        cursor: pointer;
